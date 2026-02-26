@@ -1,0 +1,10 @@
+path: ./yolo
+train: images
+val: images
+names:
+  0: victim
+  1: unwanted touching
+  2: perpetrator
+  3: sexual violence
+  4: sexual abuse
+  5: sexual harassment
